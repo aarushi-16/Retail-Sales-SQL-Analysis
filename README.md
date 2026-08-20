@@ -89,6 +89,26 @@ The dataset contains **1,000 transactions**.
 
 ---
 
+## 📸 Analysis Results
+
+### Overall Sales Performance
+
+![Overall Sales Performance](screenshots/overall_sales_performance.png)
+
+### Category Performance
+
+![Category Performance](screenshots/category_performance.png)
+
+### Monthly Sales Trend
+
+![Monthly Sales Trend](screenshots/monthly_sales_trend.png)
+
+### Customer Value Segments
+
+![Customer Value Segments](screenshots/customer_segments.png)
+
+---
+
 ## 💡 Key Business Insights
 
 ### 1. Product Category Performance
@@ -147,6 +167,10 @@ Retail-Sales-SQL-Analysis
 │   └── retail_sales.csv
 │
 ├── screenshots
+│   ├── overall_sales_performance.png
+│   ├── category_performance.png
+│   ├── monthly_sales_trend.png
+│   └── customer_segments.png
 │
 ├── sql
 │   └── analysis.sql
